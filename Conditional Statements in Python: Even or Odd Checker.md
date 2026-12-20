@@ -19,7 +19,8 @@ if a % 2 == 0:
 else:
     print("ODD")
 ## Output
-![Uploading image.png…]()
+<img width="372" height="46" alt="image" src="https://github.com/user-attachments/assets/65741bcb-a122-4cb1-9752-973c9e7933fe" />
+
 
 
 ## Result
